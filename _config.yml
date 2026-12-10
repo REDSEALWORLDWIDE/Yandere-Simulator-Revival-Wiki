@@ -1,0 +1,5 @@
+# Leave this file alone. It keeps helper files off the live site.
+exclude:
+  - README.md
+  - preview.py
+  - templates
